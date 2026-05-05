@@ -1,0 +1,3 @@
+DATABASE : rtcpos_db
+user : rtcpos_user
+password: 
